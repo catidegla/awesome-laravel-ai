@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-27T16:47:35.445Z",
+  "generatedAt": "2026-11-28T15:39:28.044Z",
   "resolved": 58,
   "unresolved": [],
   "transient": [],
   "warnings": [
-    "benbjurstrom/pgvector-scout has had no commits in 393 days",
+    "benbjurstrom/pgvector-scout has had no commits in 394 days",
     "devilsberg/laravel-mariadb-vector is marked abandoned on Packagist",
     "devilsberg/laravel-mariadb-vector is archived on GitHub"
   ],
   "packages": {
     "prism-php/prism": {
-      "downloads": 8894677,
-      "downloadsMonthly": 981493,
+      "downloads": 8909419,
+      "downloadsMonthly": 955145,
       "favers": 2431,
       "repository": "https://github.com/prism-php/prism",
       "stars": 2429,
@@ -22,8 +22,8 @@
       "stale": false
     },
     "theodo-group/llphant": {
-      "downloads": 626395,
-      "downloadsMonthly": 45862,
+      "downloads": 627423,
+      "downloadsMonthly": 44644,
       "favers": 1723,
       "repository": "https://github.com/LLPhant/LLPhant",
       "stars": 1719,
@@ -34,8 +34,8 @@
       "stale": false
     },
     "cognesy/instructor-php": {
-      "downloads": 153012,
-      "downloadsMonthly": 9733,
+      "downloads": 153652,
+      "downloadsMonthly": 10148,
       "favers": 329,
       "repository": "https://github.com/cognesy/instructor-php",
       "stars": 328,
@@ -46,8 +46,8 @@
       "stale": false
     },
     "neuron-core/neuron-laravel": {
-      "downloads": 103949,
-      "downloadsMonthly": 16656,
+      "downloads": 104133,
+      "downloadsMonthly": 15980,
       "favers": 123,
       "repository": "https://github.com/neuron-core/neuron-laravel",
       "stars": 124,
@@ -58,8 +58,8 @@
       "stale": false
     },
     "moe-mizrak/laravel-openrouter": {
-      "downloads": 308588,
-      "downloadsMonthly": 31243,
+      "downloads": 309086,
+      "downloadsMonthly": 30889,
       "favers": 161,
       "repository": "https://github.com/moe-mizrak/laravel-openrouter",
       "stars": 160,
@@ -70,8 +70,8 @@
       "stale": false
     },
     "openai-php/laravel": {
-      "downloads": 14268168,
-      "downloadsMonthly": 1262702,
+      "downloads": 14287109,
+      "downloadsMonthly": 1235452,
       "favers": 3764,
       "repository": "https://github.com/openai-php/laravel",
       "stars": 3766,
@@ -82,20 +82,20 @@
       "stale": false
     },
     "openai-php/client": {
-      "downloads": 40833726,
-      "downloadsMonthly": 3418718,
+      "downloads": 40899327,
+      "downloadsMonthly": 3352072,
       "favers": 5858,
       "repository": "https://github.com/openai-php/client",
       "stars": 5836,
-      "pushedAt": "2026-11-27T11:26:54Z",
+      "pushedAt": "2026-11-28T12:15:24Z",
       "license": "MIT",
       "archived": false,
       "abandoned": false,
       "stale": false
     },
     "google-gemini-php/laravel": {
-      "downloads": 963748,
-      "downloadsMonthly": 92865,
+      "downloads": 965836,
+      "downloadsMonthly": 90910,
       "favers": 647,
       "repository": "https://github.com/google-gemini-php/laravel",
       "stars": 645,
@@ -106,8 +106,8 @@
       "stale": false
     },
     "cloudstudio/ollama-laravel": {
-      "downloads": 176446,
-      "downloadsMonthly": 9717,
+      "downloads": 176586,
+      "downloadsMonthly": 9568,
       "favers": 477,
       "repository": "https://github.com/cloudstudio/ollama-laravel",
       "stars": 478,
@@ -118,8 +118,8 @@
       "stale": false
     },
     "anthropic-ai/sdk": {
-      "downloads": 5744847,
-      "downloadsMonthly": 2377004,
+      "downloads": 5806578,
+      "downloadsMonthly": 2364262,
       "favers": 201,
       "repository": "https://github.com/anthropics/anthropic-sdk-php",
       "stars": 200,
@@ -130,9 +130,9 @@
       "stale": false
     },
     "mozex/anthropic-laravel": {
-      "downloads": 593518,
-      "downloadsMonthly": 72719,
-      "favers": 76,
+      "downloads": 595181,
+      "downloadsMonthly": 73175,
+      "favers": 77,
       "repository": "https://github.com/mozex/anthropic-laravel",
       "stars": 75,
       "pushedAt": "2026-11-13T00:52:58Z",
@@ -142,9 +142,9 @@
       "stale": false
     },
     "claude-php/claude-php-sdk-laravel": {
-      "downloads": 40531,
-      "downloadsMonthly": 4515,
-      "favers": 53,
+      "downloads": 40539,
+      "downloadsMonthly": 4350,
+      "favers": 52,
       "repository": "https://github.com/claude-php/Claude-PHP-SDK-Laravel",
       "stars": 52,
       "pushedAt": "2026-02-17T21:48:06Z",
@@ -154,8 +154,8 @@
       "stale": false
     },
     "deepseek-php/deepseek-php-client": {
-      "downloads": 131451,
-      "downloadsMonthly": 9343,
+      "downloads": 131600,
+      "downloadsMonthly": 9066,
       "favers": 480,
       "repository": "https://github.com/deepseek-php/deepseek-php-client",
       "stars": 475,
@@ -166,8 +166,8 @@
       "stale": false
     },
     "deepseek-php/deepseek-laravel": {
-      "downloads": 51609,
-      "downloadsMonthly": 3192,
+      "downloads": 51660,
+      "downloadsMonthly": 3132,
       "favers": 406,
       "repository": "https://github.com/deepseek-php/deepseek-laravel",
       "stars": 403,
@@ -178,20 +178,20 @@
       "stale": false
     },
     "laravel/mcp": {
-      "downloads": 62470524,
-      "downloadsMonthly": 12822727,
-      "favers": 879,
+      "downloads": 62764213,
+      "downloadsMonthly": 12703925,
+      "favers": 885,
       "repository": "https://github.com/laravel/mcp",
       "stars": 883,
-      "pushedAt": "2026-11-24T17:06:35Z",
+      "pushedAt": "2026-11-28T09:48:46Z",
       "license": "MIT",
       "archived": false,
       "abandoned": false,
       "stale": false
     },
     "php-mcp/laravel": {
-      "downloads": 382269,
-      "downloadsMonthly": 70635,
+      "downloads": 383807,
+      "downloadsMonthly": 70145,
       "favers": 478,
       "repository": "https://github.com/php-mcp/laravel",
       "stars": 477,
@@ -202,8 +202,8 @@
       "stale": false
     },
     "opgginc/laravel-mcp-server": {
-      "downloads": 83849,
-      "downloadsMonthly": 4428,
+      "downloads": 84008,
+      "downloadsMonthly": 4465,
       "favers": 330,
       "repository": "https://github.com/opgginc/laravel-mcp-server",
       "stars": 331,
@@ -214,8 +214,8 @@
       "stale": false
     },
     "kirschbaum-development/laravel-loop": {
-      "downloads": 22120,
-      "downloadsMonthly": 1182,
+      "downloads": 22130,
+      "downloadsMonthly": 1187,
       "favers": 131,
       "repository": "https://github.com/kirschbaum-development/laravel-loop",
       "stars": 131,
@@ -226,8 +226,8 @@
       "stale": false
     },
     "lucianotonet/laravel-telescope-mcp": {
-      "downloads": 64747,
-      "downloadsMonthly": 7661,
+      "downloads": 64878,
+      "downloadsMonthly": 7526,
       "favers": 23,
       "repository": "https://github.com/lucianotonet/laravel-telescope-mcp",
       "stars": 23,
@@ -238,8 +238,8 @@
       "stale": false
     },
     "onelearningcommunity/laravel-model-explorer": {
-      "downloads": 128424,
-      "downloadsMonthly": 21537,
+      "downloads": 128558,
+      "downloadsMonthly": 20186,
       "favers": 7,
       "repository": "https://github.com/One-Learning-Community/laravel-model-explorer",
       "stars": 7,
@@ -250,8 +250,8 @@
       "stale": false
     },
     "anilcancakir/laravel-agent-mcp": {
-      "downloads": 131616,
-      "downloadsMonthly": 21726,
+      "downloads": 132494,
+      "downloadsMonthly": 22001,
       "favers": 4,
       "repository": "https://github.com/anilcancakir/laravel-agent-mcp",
       "stars": 4,
@@ -262,8 +262,8 @@
       "stale": false
     },
     "redberry/mcp-client-laravel": {
-      "downloads": 180215,
-      "downloadsMonthly": 21255,
+      "downloads": 180510,
+      "downloadsMonthly": 20785,
       "favers": 13,
       "repository": "https://github.com/RedberryProducts/mcp-client-laravel",
       "stars": 13,
@@ -274,8 +274,8 @@
       "stale": false
     },
     "mattiasgeniar/filament-mcp": {
-      "downloads": 10372,
-      "downloadsMonthly": 7515,
+      "downloads": 10387,
+      "downloadsMonthly": 7489,
       "favers": 13,
       "repository": "https://github.com/mattiasgeniar/filament-mcp",
       "stars": 13,
@@ -286,8 +286,8 @@
       "stale": false
     },
     "maestroerror/laragent": {
-      "downloads": 272154,
-      "downloadsMonthly": 25990,
+      "downloads": 272448,
+      "downloadsMonthly": 25329,
       "favers": 645,
       "repository": "https://github.com/MaestroError/LarAgent",
       "stars": 645,
@@ -298,8 +298,8 @@
       "stale": false
     },
     "fomvasss/laravel-ai-tasks": {
-      "downloads": 8543,
-      "downloadsMonthly": 1748,
+      "downloads": 8553,
+      "downloadsMonthly": 1715,
       "favers": 41,
       "repository": "https://github.com/fomvasss/laravel-ai-tasks",
       "stars": 41,
@@ -311,7 +311,7 @@
     },
     "alidaaer/laravel-ai-agent": {
       "downloads": 2172,
-      "downloadsMonthly": 228,
+      "downloadsMonthly": 224,
       "favers": 31,
       "repository": "https://github.com/alidaaer/Laravel-AI-Agent",
       "stars": 31,
@@ -322,9 +322,9 @@
       "stale": false
     },
     "moneo/laravel-rag": {
-      "downloads": 31,
-      "downloadsMonthly": 6,
-      "favers": 40,
+      "downloads": 32,
+      "downloadsMonthly": 7,
+      "favers": 41,
       "repository": "https://github.com/moneo/laravel-rag",
       "stars": 41,
       "pushedAt": "2026-06-21T05:42:17Z",
@@ -334,8 +334,8 @@
       "stale": false
     },
     "benbjurstrom/pgvector-scout": {
-      "downloads": 10121,
-      "downloadsMonthly": 152,
+      "downloads": 10122,
+      "downloadsMonthly": 150,
       "favers": 74,
       "repository": "https://github.com/benbjurstrom/pgvector-scout",
       "stars": 74,
@@ -346,8 +346,8 @@
       "stale": true
     },
     "mcpuishor/qdrant-laravel": {
-      "downloads": 22500,
-      "downloadsMonthly": 3044,
+      "downloads": 22585,
+      "downloadsMonthly": 3093,
       "favers": 11,
       "repository": "https://github.com/mcpuishor/qdrant-laravel",
       "stars": 11,
@@ -371,7 +371,7 @@
     },
     "devilsberg/laravel-mariadb-vector": {
       "downloads": 2862,
-      "downloadsMonthly": 351,
+      "downloadsMonthly": 347,
       "favers": 10,
       "repository": "https://github.com/erik-ros-devilsberg/laravel-mariadb-vector",
       "stars": 9,
@@ -382,7 +382,7 @@
       "stale": false
     },
     "brynj-digital/laravel-scout-vectorize": {
-      "downloads": 477,
+      "downloads": 479,
       "downloadsMonthly": 65,
       "favers": 8,
       "repository": "https://github.com/brynj-digital/laravel-scout-vectorize",
@@ -418,20 +418,20 @@
       "stale": false
     },
     "laravel/boost": {
-      "downloads": 57146922,
-      "downloadsMonthly": 10694462,
-      "favers": 3702,
+      "downloads": 57392605,
+      "downloadsMonthly": 10580364,
+      "favers": 3704,
       "repository": "https://github.com/laravel/boost",
       "stars": 3698,
-      "pushedAt": "2026-11-25T00:25:32Z",
+      "pushedAt": "2026-11-28T07:50:25Z",
       "license": "MIT",
       "archived": false,
       "abandoned": false,
       "stale": false
     },
     "spatie/boost-spatie-guidelines": {
-      "downloads": 543358,
-      "downloadsMonthly": 104354,
+      "downloads": 545118,
+      "downloadsMonthly": 102883,
       "favers": 109,
       "repository": "https://github.com/spatie/boost-spatie-guidelines",
       "stars": 109,
@@ -442,8 +442,8 @@
       "stale": false
     },
     "spatie/guidelines-skills": {
-      "downloads": 413027,
-      "downloadsMonthly": 106320,
+      "downloads": 419326,
+      "downloadsMonthly": 108740,
       "favers": 99,
       "repository": "https://github.com/spatie/guidelines-skills",
       "stars": 101,
@@ -454,8 +454,8 @@
       "stale": false
     },
     "joshcirre/instruckt-laravel": {
-      "downloads": 65688,
-      "downloadsMonthly": 6010,
+      "downloads": 65753,
+      "downloadsMonthly": 5862,
       "favers": 174,
       "repository": "https://github.com/joshcirre/instruckt-laravel",
       "stars": 174,
@@ -466,7 +466,7 @@
       "stale": false
     },
     "mischasigtermans/laravel-altitude": {
-      "downloads": 34292,
+      "downloads": 34378,
       "downloadsMonthly": 3709,
       "favers": 122,
       "repository": "https://github.com/mischasigtermans/laravel-altitude",
@@ -478,11 +478,11 @@
       "stale": false
     },
     "andreapollastri/larapilot": {
-      "downloads": 2219,
-      "downloadsMonthly": 709,
+      "downloads": 2243,
+      "downloadsMonthly": 696,
       "favers": 24,
       "repository": "https://github.com/andreapollastri/larapilot",
-      "stars": 25,
+      "stars": 26,
       "pushedAt": "2026-11-19T14:23:20Z",
       "license": "MIT",
       "archived": false,
@@ -490,8 +490,8 @@
       "stale": false
     },
     "sandermuller/package-boost-laravel": {
-      "downloads": 13663,
-      "downloadsMonthly": 3467,
+      "downloads": 13713,
+      "downloadsMonthly": 3365,
       "favers": 3,
       "repository": "https://github.com/SanderMuller/package-boost-laravel",
       "stars": 3,
@@ -502,11 +502,11 @@
       "stale": false
     },
     "mrpunyapal/laravel-auditor": {
-      "downloads": 63779,
-      "downloadsMonthly": 15192,
+      "downloads": 64122,
+      "downloadsMonthly": 15281,
       "favers": 83,
       "repository": "https://github.com/MrPunyapal/laravel-auditor",
-      "stars": 83,
+      "stars": 85,
       "pushedAt": "2026-11-25T15:54:06Z",
       "license": "MIT",
       "archived": false,
@@ -514,20 +514,20 @@
       "stale": false
     },
     "promptphp/deck": {
-      "downloads": 22785,
-      "downloadsMonthly": 4914,
+      "downloads": 22817,
+      "downloadsMonthly": 4746,
       "favers": 119,
       "repository": "https://github.com/promptphp/deck",
-      "stars": 118,
-      "pushedAt": "2026-11-27T13:47:50Z",
+      "stars": 117,
+      "pushedAt": "2026-11-28T12:55:52Z",
       "license": "MIT",
       "archived": false,
       "abandoned": false,
       "stale": false
     },
     "pestphp/pest-plugin-evals": {
-      "downloads": 306577,
-      "downloadsMonthly": 120823,
+      "downloads": 313325,
+      "downloadsMonthly": 125059,
       "favers": 5,
       "repository": "https://github.com/pestphp/pest-plugin-evals",
       "stars": 5,
@@ -538,8 +538,8 @@
       "stale": false
     },
     "padosoft/eval-harness": {
-      "downloads": 10116,
-      "downloadsMonthly": 459,
+      "downloads": 10119,
+      "downloadsMonthly": 455,
       "favers": 7,
       "repository": "https://github.com/padosoft/eval-harness",
       "stars": 7,
@@ -551,7 +551,7 @@
     },
     "larswiegers/laravel-ai-evaluation": {
       "downloads": 5387,
-      "downloadsMonthly": 732,
+      "downloadsMonthly": 718,
       "favers": 7,
       "repository": "https://github.com/LarsWiegers/laravel-ai-evaluation",
       "stars": 7,
@@ -562,20 +562,20 @@
       "stale": false
     },
     "spectra-php/laravel-spectra": {
-      "downloads": 6604,
-      "downloadsMonthly": 1378,
+      "downloads": 6721,
+      "downloadsMonthly": 1356,
       "favers": 43,
       "repository": "https://github.com/spectra-php/laravel-spectra",
-      "stars": 43,
-      "pushedAt": "2026-11-27T14:45:39Z",
+      "stars": 44,
+      "pushedAt": "2026-11-28T13:56:58Z",
       "license": "MIT",
       "archived": false,
       "abandoned": false,
       "stale": false
     },
     "helgesverre/toon": {
-      "downloads": 681410,
-      "downloadsMonthly": 186739,
+      "downloads": 687075,
+      "downloadsMonthly": 186270,
       "favers": 134,
       "repository": "https://github.com/HelgeSverre/toon-php",
       "stars": 134,
@@ -586,8 +586,8 @@
       "stale": false
     },
     "mischasigtermans/laravel-toon": {
-      "downloads": 91466,
-      "downloadsMonthly": 12763,
+      "downloads": 91746,
+      "downloadsMonthly": 12552,
       "favers": 149,
       "repository": "https://github.com/mischasigtermans/laravel-toon",
       "stars": 149,
@@ -598,8 +598,8 @@
       "stale": false
     },
     "yethee/tiktoken": {
-      "downloads": 6071217,
-      "downloadsMonthly": 552700,
+      "downloads": 6081512,
+      "downloadsMonthly": 539919,
       "favers": 167,
       "repository": "https://github.com/yethee/tiktoken-php",
       "stars": 167,
@@ -610,8 +610,8 @@
       "stale": false
     },
     "rajentrivedi/tokenizer-x": {
-      "downloads": 296292,
-      "downloadsMonthly": 7090,
+      "downloads": 296400,
+      "downloadsMonthly": 6894,
       "favers": 92,
       "repository": "https://github.com/rajentrivedi/tokenizer-x",
       "stars": 91,
@@ -622,8 +622,8 @@
       "stale": false
     },
     "schaefersoft/laravel-llms-txt": {
-      "downloads": 7069,
-      "downloadsMonthly": 1267,
+      "downloads": 7092,
+      "downloadsMonthly": 1186,
       "favers": 9,
       "repository": "https://github.com/schaefersoft/laravel-llms-txt",
       "stars": 9,
@@ -634,11 +634,11 @@
       "stale": false
     },
     "hszope/laravel-aigeo": {
-      "downloads": 2372,
-      "downloadsMonthly": 491,
+      "downloads": 2380,
+      "downloadsMonthly": 469,
       "favers": 72,
       "repository": "https://github.com/GitHiteshZope/aigeo",
-      "stars": 73,
+      "stars": 74,
       "pushedAt": "2026-04-14T18:23:28Z",
       "license": "MIT",
       "archived": false,
@@ -646,8 +646,8 @@
       "stale": false
     },
     "relaticle/ink": {
-      "downloads": 13359,
-      "downloadsMonthly": 5342,
+      "downloads": 13482,
+      "downloadsMonthly": 5389,
       "favers": 17,
       "repository": "https://github.com/relaticle/ink",
       "stars": 17,
@@ -670,8 +670,8 @@
       "stale": false
     },
     "eslam-reda-div/filament-copilot": {
-      "downloads": 37350,
-      "downloadsMonthly": 5904,
+      "downloads": 37501,
+      "downloadsMonthly": 5812,
       "favers": 47,
       "repository": "https://github.com/eslam-reda-div/filament-copilot",
       "stars": 47,
@@ -682,7 +682,7 @@
       "stale": false
     },
     "halilcosdu/laravel-chatbot": {
-      "downloads": 8041,
+      "downloads": 8047,
       "downloadsMonthly": 350,
       "favers": 68,
       "repository": "https://github.com/halilcosdu/laravel-chatbot",
@@ -694,8 +694,8 @@
       "stale": false
     },
     "cboxdk/statamic-mcp": {
-      "downloads": 69573,
-      "downloadsMonthly": 16491,
+      "downloads": 69761,
+      "downloadsMonthly": 16138,
       "favers": 40,
       "repository": "https://github.com/cboxdk/statamic-mcp",
       "stars": 40,
