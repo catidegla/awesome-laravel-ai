@@ -28,7 +28,7 @@ The general Laravel lists are much larger and better established, `chiraggude/aw
 
 <!-- LIST:START -->
 
-_58 packages. Figures refreshed 2026-12-24._
+_58 packages. Figures refreshed 2026-12-25._
 
 ## Contents
 
@@ -50,10 +50,10 @@ One API across OpenAI, Anthropic, Gemini, Ollama and the rest. Start here if you
 | Package | Stars | Installs | What it does |
 | :--- | ---: | ---: | :--- |
 | [prism-php/prism](https://github.com/prism-php/prism) `popular` | 2.4K | 9.8M | The de facto standard. Unified text generation, structured output, embeddings and tool calling across every major provider, with a fluent Laravel-native API. |
-| [theodo-group/llphant](https://github.com/LLPhant/LLPhant) | 1.7K | 675.1K | Full generative AI toolkit for PHP: chat, embeddings, vector stores and question answering. Framework agnostic with Laravel bindings. |
-| [cognesy/instructor-php](https://github.com/cognesy/instructor-php) | 328 | 163.7K | Structured output done properly. Define a PHP class, get back a validated instance instead of hand-parsing JSON out of a string. |
-| [moe-mizrak/laravel-openrouter](https://github.com/moe-mizrak/laravel-openrouter) | 160 | 331.8K | OpenRouter integration, which gets you several hundred models through a single credential. |
-| [neuron-core/neuron-laravel](https://github.com/neuron-core/neuron-laravel) <br>`archived` | 126 | 122.4K | Official Laravel SDK for Neuron, covering agents, RAG and workflows behind one interface. |
+| [theodo-group/llphant](https://github.com/LLPhant/LLPhant) | 1.7K | 676.9K | Full generative AI toolkit for PHP: chat, embeddings, vector stores and question answering. Framework agnostic with Laravel bindings. |
+| [cognesy/instructor-php](https://github.com/cognesy/instructor-php) | 328 | 163.8K | Structured output done properly. Define a PHP class, get back a validated instance instead of hand-parsing JSON out of a string. |
+| [moe-mizrak/laravel-openrouter](https://github.com/moe-mizrak/laravel-openrouter) | 160 | 332.1K | OpenRouter integration, which gets you several hundred models through a single credential. |
+| [neuron-core/neuron-laravel](https://github.com/neuron-core/neuron-laravel) <br>`archived` | 126 | 122.7K | Official Laravel SDK for Neuron, covering agents, RAG and workflows behind one interface. |
 
 ## Provider SDKs and Clients
 
@@ -62,13 +62,13 @@ Thin, direct clients for when you only target one provider and want its full sur
 | Package | Stars | Installs | What it does |
 | :--- | ---: | ---: | :--- |
 | [openai-php/laravel](https://github.com/openai-php/laravel) `popular` | 3.8K | 15.4M | The most widely installed AI package in the Laravel world. Facade, config publishing and full OpenAI API coverage. |
-| [google-gemini-php/laravel](https://github.com/google-gemini-php/laravel) `popular` | 645 | 1.1M | Gemini for Laravel from the same team behind the OpenAI client, so the API shape will feel familiar. |
-| [cloudstudio/ollama-laravel](https://github.com/cloudstudio/ollama-laravel) `popular` | 480 | 184.4K | Talk to locally hosted models through Ollama. The obvious starting point if you want inference that never leaves your machine. |
-| [openai-php/client](https://github.com/openai-php/client) | 5.8K | 44.1M | The framework-agnostic core that the Laravel adapter wraps. Use it directly outside Laravel. |
-| [deepseek-php/deepseek-php-client](https://github.com/deepseek-php/deepseek-php-client) | 480 | 138.3K | Community-driven DeepSeek client, useful when cost per token is the deciding factor. |
-| [deepseek-php/deepseek-laravel](https://github.com/deepseek-php/deepseek-laravel) | 402 | 53.2K | The Laravel service provider for the DeepSeek client above. |
+| [google-gemini-php/laravel](https://github.com/google-gemini-php/laravel) `popular` | 646 | 1.1M | Gemini for Laravel from the same team behind the OpenAI client, so the API shape will feel familiar. |
+| [cloudstudio/ollama-laravel](https://github.com/cloudstudio/ollama-laravel) `popular` | 480 | 184.6K | Talk to locally hosted models through Ollama. The obvious starting point if you want inference that never leaves your machine. |
+| [openai-php/client](https://github.com/openai-php/client) | 5.8K | 44.2M | The framework-agnostic core that the Laravel adapter wraps. Use it directly outside Laravel. |
+| [deepseek-php/deepseek-php-client](https://github.com/deepseek-php/deepseek-php-client) | 480 | 138.5K | Community-driven DeepSeek client, useful when cost per token is the deciding factor. |
+| [deepseek-php/deepseek-laravel](https://github.com/deepseek-php/deepseek-laravel) | 402 | 53.3K | The Laravel service provider for the DeepSeek client above. |
 | [anthropic-ai/sdk](https://github.com/anthropics/anthropic-sdk-php) | 205 | 8.9M | Official Anthropic PHP SDK for the Claude API. |
-| [mozex/anthropic-laravel](https://github.com/mozex/anthropic-laravel) | 75 | 659.4K | Laravel integration for Anthropic: facade, config publishing and streaming. |
+| [mozex/anthropic-laravel](https://github.com/mozex/anthropic-laravel) | 75 | 660.1K | Laravel integration for Anthropic: facade, config publishing and streaming. |
 | [claude-php/claude-php-sdk-laravel](https://github.com/claude-php/Claude-PHP-SDK-Laravel) | 52 | 43.1K | Community Claude SDK with a Laravel service provider. |
 
 ## Model Context Protocol
@@ -77,15 +77,15 @@ Expose your Laravel app as tools an agent can call, or consume MCP servers from 
 
 | Package | Stars | Installs | What it does |
 | :--- | ---: | ---: | :--- |
-| [laravel/mcp](https://github.com/laravel/mcp) `official` | 897 | 76.3M | First-party MCP server support from the Laravel core team. Routes, tools, resources and prompts declared the way you would declare anything else in Laravel. |
-| [php-mcp/laravel](https://github.com/php-mcp/laravel) | 476 | 451.9K | Mature independent SDK. Attribute-driven tool discovery and multiple transports. Predates the official package and still ships features it lacks. |
-| [opgginc/laravel-mcp-server](https://github.com/opgginc/laravel-mcp-server) | 331 | 87.5K | Production-oriented server built around secure remote transports rather than stdio. |
+| [laravel/mcp](https://github.com/laravel/mcp) `official` | 898 | 76.9M | First-party MCP server support from the Laravel core team. Routes, tools, resources and prompts declared the way you would declare anything else in Laravel. |
+| [php-mcp/laravel](https://github.com/php-mcp/laravel) | 476 | 453.8K | Mature independent SDK. Attribute-driven tool discovery and multiple transports. Predates the official package and still ships features it lacks. |
+| [opgginc/laravel-mcp-server](https://github.com/opgginc/laravel-mcp-server) | 331 | 87.7K | Production-oriented server built around secure remote transports rather than stdio. |
 | [kirschbaum-development/laravel-loop](https://github.com/kirschbaum-development/laravel-loop) | 130 | 22.7K | MCP server that exposes Eloquent models and app actions with an auth layer in front of them. |
-| [lucianotonet/laravel-telescope-mcp](https://github.com/lucianotonet/laravel-telescope-mcp) | 24 | 72.1K | Puts Telescope entries in front of an agent so it can read your queries and exceptions while debugging. |
-| [redberry/mcp-client-laravel](https://github.com/RedberryProducts/mcp-client-laravel) | 13 | 191.4K | The other direction: consume any configured MCP server from inside your Laravel app. |
-| [mattiasgeniar/filament-mcp](https://github.com/mattiasgeniar/filament-mcp) | 13 | 15.2K | Exposes Filament resources over MCP. |
-| [onelearningcommunity/laravel-model-explorer](https://github.com/One-Learning-Community/laravel-model-explorer) | 7 | 142.4K | Zero-config browser UI and MCP server for exploring Eloquent models and their relationships. |
-| [anilcancakir/laravel-agent-mcp](https://github.com/anilcancakir/laravel-agent-mcp) | 4 | 153.6K | Deliberately read-only. A sane default when you want an agent to inspect production without being able to touch it. |
+| [lucianotonet/laravel-telescope-mcp](https://github.com/lucianotonet/laravel-telescope-mcp) | 24 | 72.2K | Puts Telescope entries in front of an agent so it can read your queries and exceptions while debugging. |
+| [redberry/mcp-client-laravel](https://github.com/RedberryProducts/mcp-client-laravel) | 13 | 191.6K | The other direction: consume any configured MCP server from inside your Laravel app. |
+| [mattiasgeniar/filament-mcp](https://github.com/mattiasgeniar/filament-mcp) | 13 | 15.3K | Exposes Filament resources over MCP. |
+| [onelearningcommunity/laravel-model-explorer](https://github.com/One-Learning-Community/laravel-model-explorer) | 7 | 142.6K | Zero-config browser UI and MCP server for exploring Eloquent models and their relationships. |
+| [anilcancakir/laravel-agent-mcp](https://github.com/anilcancakir/laravel-agent-mcp) | 4 | 154.9K | Deliberately read-only. A sane default when you want an agent to inspect production without being able to touch it. |
 
 ## Agents and Orchestration
 
@@ -93,7 +93,7 @@ Multi-step reasoning, tool calling, memory, and background agent runs.
 
 | Package | Stars | Installs | What it does |
 | :--- | ---: | ---: | :--- |
-| [maestroerror/laragent](https://github.com/MaestroError/LarAgent) `popular` | 647 | 287.6K | Agents as Laravel classes. Chat history, tools and per-agent configuration with very little ceremony. |
+| [maestroerror/laragent](https://github.com/MaestroError/LarAgent) `popular` | 647 | 287.9K | Agents as Laravel classes. Chat history, tools and per-agent configuration with very little ceremony. |
 | [fomvasss/laravel-ai-tasks](https://github.com/fomvasss/laravel-ai-tasks) | 41 | 9.2K | Task orchestrator with routing, queueing, budget caps and audit logging. Worth reading before you build your own. |
 | [alidaaer/laravel-ai-agent](https://github.com/alidaaer/Laravel-AI-Agent) | 31 | 2.3K | Agents that execute application actions behind an explicit permission model. |
 
@@ -104,12 +104,12 @@ Chunking, embedding, storage and retrieval over your own application data.
 | Package | Stars | Installs | What it does |
 | :--- | ---: | ---: | :--- |
 | [benbjurstrom/pgvector-scout](https://github.com/benbjurstrom/pgvector-scout) <br>`no recent commits` | 74 | 10.3K | pgvector driver for Laravel Scout. If you already run Postgres, this is the shortest path to semantic search. |
-| [moneo/laravel-rag](https://github.com/moneo/laravel-rag) | 41 | 35 | Driver-based end to end RAG pipeline: ingest, chunk, embed, retrieve. |
+| [moneo/laravel-rag](https://github.com/moneo/laravel-rag) | 41 | 36 | Driver-based end to end RAG pipeline: ingest, chunk, embed, retrieve. |
 | [eznix86/laravel-ai-memory](https://github.com/eznix86/laravel-ai-memory) | 33 | 95 | Persistent agent memory with semantic search and reranking. |
 | [vlados/laravel-related-content](https://github.com/vlados/laravel-related-content) | 17 | 1.3K | Related content links built from pgvector embeddings. |
-| [mcpuishor/qdrant-laravel](https://github.com/mcpuishor/qdrant-laravel) | 11 | 27.5K | Fluent Qdrant client for when you outgrow a table with a vector column. |
+| [mcpuishor/qdrant-laravel](https://github.com/mcpuishor/qdrant-laravel) | 11 | 27.7K | Fluent Qdrant client for when you outgrow a table with a vector column. |
 | [devilsberg/laravel-mariadb-vector](https://github.com/erik-ros-devilsberg/laravel-mariadb-vector) <br>`archived` | 9 | 3.7K | Native MariaDB 11.7+ vector columns through Eloquent, with no extra service to run. |
-| [brynj-digital/laravel-scout-vectorize](https://github.com/brynj-digital/laravel-scout-vectorize) | 8 | 528 | Cloudflare Vectorize driver for Laravel Scout. |
+| [brynj-digital/laravel-scout-vectorize](https://github.com/brynj-digital/laravel-scout-vectorize) | 8 | 530 | Cloudflare Vectorize driver for Laravel Scout. |
 | [droath/laravel-text-chunker](https://github.com/droath/laravel-text-chunker) | 3 | 2.3K | Strategy-based text chunking. Chunk quality decides retrieval quality, so this matters more than it looks. |
 
 ## AI-Assisted Development
@@ -118,14 +118,14 @@ Packages that make coding agents measurably better at working on Laravel codebas
 
 | Package | Stars | Installs | What it does |
 | :--- | ---: | ---: | :--- |
-| [laravel/boost](https://github.com/laravel/boost) `official` | 3.7K | 68.4M | First-party. Feeds coding agents accurate, version-specific Laravel context plus app introspection tools. Install this before blaming the model. |
-| [joshcirre/instruckt-laravel](https://github.com/joshcirre/instruckt-laravel) | 174 | 69K | Visual feedback loop so a coding agent can see the page it just changed. |
-| [promptphp/deck](https://github.com/promptphp/deck) | 126 | 26.2K | Versioned, file-based prompt management. Treats prompts as reviewable artifacts instead of strings buried in a controller. |
-| [mischasigtermans/laravel-altitude](https://github.com/mischasigtermans/altitude-marketplace) <br>`abandoned` | 124 | 37.1K | Agent definitions tuned for the TALL stack. |
-| [spatie/boost-spatie-guidelines](https://github.com/spatie/boost-spatie-guidelines) | 109 | 614.6K | Spatie house style as Boost guidelines, so generated code matches how the ecosystem actually writes Laravel. |
-| [spatie/guidelines-skills](https://github.com/spatie/guidelines-skills) | 107 | 509.9K | The same guidelines packaged as portable agent skills. |
-| [mrpunyapal/laravel-auditor](https://github.com/MrPunyapal/laravel-auditor) | 93 | 76K | Read-only context tools plus an evidence-based audit methodology for reviewing an unfamiliar codebase. |
-| [andreapollastri/larapilot](https://github.com/andreapollastri/larapilot) | 29 | 5K | Spec-driven workflow: discovery, backlog and planning before any code gets generated. |
+| [laravel/boost](https://github.com/laravel/boost) `official` | 3.7K | 68.8M | First-party. Feeds coding agents accurate, version-specific Laravel context plus app introspection tools. Install this before blaming the model. |
+| [joshcirre/instruckt-laravel](https://github.com/joshcirre/instruckt-laravel) | 174 | 69.1K | Visual feedback loop so a coding agent can see the page it just changed. |
+| [promptphp/deck](https://github.com/promptphp/deck) | 126 | 26.3K | Versioned, file-based prompt management. Treats prompts as reviewable artifacts instead of strings buried in a controller. |
+| [mischasigtermans/laravel-altitude](https://github.com/mischasigtermans/altitude-marketplace) <br>`abandoned` | 124 | 37.2K | Agent definitions tuned for the TALL stack. |
+| [spatie/boost-spatie-guidelines](https://github.com/spatie/boost-spatie-guidelines) | 109 | 617K | Spatie house style as Boost guidelines, so generated code matches how the ecosystem actually writes Laravel. |
+| [spatie/guidelines-skills](https://github.com/spatie/guidelines-skills) | 107 | 511.9K | The same guidelines packaged as portable agent skills. |
+| [mrpunyapal/laravel-auditor](https://github.com/MrPunyapal/laravel-auditor) | 93 | 76.5K | Read-only context tools plus an evidence-based audit methodology for reviewing an unfamiliar codebase. |
+| [andreapollastri/larapilot](https://github.com/andreapollastri/larapilot) | 29 | 5.1K | Spec-driven workflow: discovery, backlog and planning before any code gets generated. |
 | [sandermuller/package-boost-laravel](https://github.com/SanderMuller/package-boost-laravel) | 3 | 18.9K | Agent skills aimed specifically at people authoring Laravel packages. |
 
 ## Evaluation and Observability
@@ -134,8 +134,8 @@ Know whether your AI feature works, and what it costs, before your users tell yo
 
 | Package | Stars | Installs | What it does |
 | :--- | ---: | ---: | :--- |
-| [pestphp/pest-plugin-evals](https://github.com/pestphp/pest-plugin-evals) `official` | 7 | 438.7K | Evals as Pest tests. LLM-as-judge and semantic assertions running in the same suite as everything else. |
-| [spectra-php/laravel-spectra](https://github.com/spectra-php/laravel-spectra) | 48 | 8.5K | Observability for LLM calls: traces, token counts and spend, inside your own app. |
+| [pestphp/pest-plugin-evals](https://github.com/pestphp/pest-plugin-evals) `official` | 7 | 442K | Evals as Pest tests. LLM-as-judge and semantic assertions running in the same suite as everything else. |
+| [spectra-php/laravel-spectra](https://github.com/spectra-php/laravel-spectra) | 48 | 8.6K | Observability for LLM calls: traces, token counts and spend, inside your own app. |
 | [larswiegers/laravel-ai-evaluation](https://github.com/LarsWiegers/laravel-ai-evaluation) | 8 | 6.1K | Lightweight eval runner for AI features. |
 | [padosoft/eval-harness](https://github.com/padosoft/eval-harness) | 7 | 10.4K | Golden dataset harness for RAG and LLM pipelines. |
 
@@ -146,9 +146,9 @@ Fit more context into fewer tokens.
 | Package | Stars | Installs | What it does |
 | :--- | ---: | ---: | :--- |
 | [yethee/tiktoken](https://github.com/yethee/tiktoken-php) | 167 | 6.6M | PHP tiktoken port. Count tokens before you send them, not after the invoice arrives. |
-| [mischasigtermans/laravel-toon](https://github.com/mischasigtermans/laravel-toon) | 149 | 103.4K | TOON encoder and decoder wired into Laravel. |
-| [helgesverre/toon](https://github.com/HelgeSverre/toon-php) | 135 | 882.8K | Token-Oriented Object Notation. Noticeably cheaper than JSON when you are stuffing structured data into a prompt. |
-| [rajentrivedi/tokenizer-x](https://github.com/rajentrivedi/tokenizer-x) | 91 | 303.1K | Counts the tokens a prompt will cost across several model families. |
+| [mischasigtermans/laravel-toon](https://github.com/mischasigtermans/laravel-toon) | 149 | 103.6K | TOON encoder and decoder wired into Laravel. |
+| [helgesverre/toon](https://github.com/HelgeSverre/toon-php) | 135 | 886.3K | Token-Oriented Object Notation. Noticeably cheaper than JSON when you are stuffing structured data into a prompt. |
+| [rajentrivedi/tokenizer-x](https://github.com/rajentrivedi/tokenizer-x) | 91 | 303.2K | Counts the tokens a prompt will cost across several model families. |
 
 ## Content and Discoverability
 
@@ -157,7 +157,7 @@ Making a Laravel app legible to crawlers and answer engines.
 | Package | Stars | Installs | What it does |
 | :--- | ---: | ---: | :--- |
 | [hszope/laravel-aigeo](https://github.com/GitHiteshZope/aigeo) | 74 | 2.8K | Generative engine optimization helpers for getting products surfaced inside AI answers. |
-| [relaticle/ink](https://github.com/relaticle/ink) | 17 | 16.7K | Filament-native publishing that emits AI-citable article markup. |
+| [relaticle/ink](https://github.com/relaticle/ink) | 17 | 16.8K | Filament-native publishing that emits AI-citable article markup. |
 | [schaefersoft/laravel-llms-txt](https://github.com/schaefersoft/laravel-llms-txt) | 11 | 9.6K | Generates llms.txt and llms-full.txt so crawlers get a clean map of your site. |
 
 ## Utilities
@@ -166,9 +166,9 @@ Focused single-purpose tools that did not fit anywhere else.
 
 | Package | Stars | Installs | What it does |
 | :--- | ---: | ---: | :--- |
-| [halilcosdu/laravel-chatbot](https://github.com/halilcosdu/laravel-chatbot) | 68 | 8.3K | Laravel-native chatbot built on the OpenAI Responses API. |
-| [eslam-reda-div/filament-copilot](https://github.com/eslam-reda-div/filament-copilot) | 47 | 45.1K | Drops an AI copilot panel into a Filament admin. |
-| [cboxdk/statamic-mcp](https://github.com/cboxdk/statamic-mcp) | 43 | 92.4K | MCP server for Statamic v6, if your Laravel app happens to be a Statamic site. |
+| [halilcosdu/laravel-chatbot](https://github.com/halilcosdu/laravel-chatbot) | 68 | 8.4K | Laravel-native chatbot built on the OpenAI Responses API. |
+| [eslam-reda-div/filament-copilot](https://github.com/eslam-reda-div/filament-copilot) | 47 | 45.4K | Drops an AI copilot panel into a Filament admin. |
+| [cboxdk/statamic-mcp](https://github.com/cboxdk/statamic-mcp) | 43 | 92.9K | MCP server for Statamic v6, if your Laravel app happens to be a Statamic site. |
 | [statikbe/laravel-ai-translation](https://github.com/statikbe/laravel-ai-translation) | 2 | 5 | Modular AI translation gateway for Laravel language files. |
 
 <!-- LIST:END -->
