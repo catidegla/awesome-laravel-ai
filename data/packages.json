@@ -300,6 +300,11 @@
       "summary": "Observability for LLM calls: traces, token counts and spend, inside your own app."
     },
     {
+      "packagist": "ctxflow/otel-prism",
+      "category": "evals",
+      "summary": "Traces the text and structured calls of Laravel Prism as OpenTelemetry GenAI spans and exports them to ctxflow.sh, which shows what each agent turn retrieved and was given."
+    },
+    {
       "packagist": "helgesverre/toon",
       "category": "tokens",
       "summary": "Token-Oriented Object Notation. Noticeably cheaper than JSON when you are stuffing structured data into a prompt."
